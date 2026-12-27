@@ -1,0 +1,17 @@
+WiFi Troubleshooting Guide
+
+Issue:
+User unable to connect to WiFi.
+
+Resolution Steps:
+
+1. Verify WiFi is enabled.
+2. Check signal strength.
+3. Restart WiFi adapter.
+4. Forget and reconnect to the network.
+5. Verify WiFi password.
+6. Restart router or access point.
+7. Run network diagnostics.
+
+Escalation:
+Contact Network Support Team if connectivity issues persist.

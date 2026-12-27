@@ -1,0 +1,17 @@
+Outlook Troubleshooting Guide
+
+Issue:
+Outlook not opening, syncing, or sending emails.
+
+Resolution Steps:
+
+1. Restart Outlook.
+2. Verify internet connection.
+3. Check mailbox storage quota.
+4. Reconfigure Outlook profile.
+5. Run Outlook in Safe Mode.
+6. Repair Office installation.
+7. Verify Exchange server connectivity.
+
+Escalation:
+Contact Messaging Support Team if mailbox issues continue.

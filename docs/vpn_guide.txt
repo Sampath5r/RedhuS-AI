@@ -1,0 +1,17 @@
+VPN Troubleshooting Guide
+
+Issue:
+User unable to connect to VPN.
+
+Resolution Steps:
+
+1. Verify internet connectivity.
+2. Confirm VPN username and password.
+3. Restart the VPN client.
+4. Reconnect to the VPN gateway.
+5. Clear cached VPN credentials.
+6. Ensure VPN software is updated.
+7. Check if VPN service is operational.
+
+Escalation:
+Contact the Network Support Team if the issue persists.

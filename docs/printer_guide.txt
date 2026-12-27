@@ -1,0 +1,17 @@
+Printer Troubleshooting Guide
+
+Issue:
+Printer not printing or unavailable.
+
+Resolution Steps:
+
+1. Check printer power status.
+2. Verify printer cable or network connection.
+3. Ensure printer is online.
+4. Restart the printer.
+5. Clear pending print jobs.
+6. Reinstall or update printer drivers.
+7. Set the correct default printer.
+
+Escalation:
+Contact Hardware Support if the printer remains unavailable.

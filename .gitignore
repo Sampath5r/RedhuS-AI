@@ -1,4 +1,57 @@
-venv/
-__pycache__/
+
+# Environment variables and secrets
 .env
-*.pyc
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Generated vector database
+chroma_db/
+
+# Application logs
+logs/
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Local database files and backups
+*.sqlite3
+*.db
+*.sql.gz
+
+# Local incident data
+incident.csv
+# Local incident data
+incident.csv
+# Local test scripts containing credentials
+/test.py

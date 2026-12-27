@@ -1,0 +1,17 @@
+Blue Screen Troubleshooting Guide
+
+Issue:
+System displaying Blue Screen of Death (BSOD).
+
+Resolution Steps:
+
+1. Record the error code displayed.
+2. Restart the computer.
+3. Check for recent hardware changes.
+4. Update device drivers.
+5. Run Windows Memory Diagnostic.
+6. Check disk health using CHKDSK.
+7. Install latest Windows updates.
+
+Escalation:
+Contact Desktop Support Team if BSOD reoccurs.

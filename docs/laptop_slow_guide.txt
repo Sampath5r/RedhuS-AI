@@ -1,0 +1,18 @@
+Laptop Performance Troubleshooting Guide
+
+Issue:
+Laptop running slowly or freezing.
+
+Resolution Steps:
+
+1. Restart the laptop.
+2. Close unnecessary applications.
+3. Check CPU and memory utilization.
+4. Remove temporary files.
+5. Run antivirus and malware scan.
+6. Verify available disk space.
+7. Disable unnecessary startup applications.
+8. Install operating system updates.
+
+Escalation:
+Contact Desktop Support Team if performance remains poor.

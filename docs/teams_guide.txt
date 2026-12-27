@@ -1,0 +1,17 @@
+Microsoft Teams Troubleshooting Guide
+
+Issue:
+Teams not launching, crashing, or unable to join meetings.
+
+Resolution Steps:
+
+1. Restart Microsoft Teams.
+2. Verify internet connectivity.
+3. Sign out and sign in again.
+4. Clear Teams cache.
+5. Update Teams to the latest version.
+6. Verify microphone and camera permissions.
+7. Reinstall Teams if required.
+
+Escalation:
+Contact Collaboration Support Team if the issue continues.

@@ -1,0 +1,54 @@
+Mobile Device Overheating Troubleshooting Guide
+
+Issue:
+Mobile phone becomes excessively hot during normal usage.
+
+Common Causes:
+- Too many applications running simultaneously
+- High screen brightness
+- Background app activity
+- Software updates running in background
+- Faulty charger or battery
+- Excessive gaming or video streaming
+- Poor network signal causing constant reconnection attempts
+
+Troubleshooting Steps:
+
+1. Close Background Applications
+- Open recent apps.
+- Close all unnecessary applications.
+
+2. Restart Device
+- Power off the mobile device.
+- Wait 30 seconds.
+- Turn it back on.
+
+3. Reduce Screen Brightness
+- Lower display brightness.
+- Enable auto-brightness if available.
+
+4. Disable Unused Features
+- Turn off Bluetooth, GPS, Hotspot, and NFC when not needed.
+
+5. Check Battery Usage
+- Go to Settings > Battery.
+- Identify applications consuming excessive power.
+
+6. Update Software
+- Navigate to Settings > System Updates.
+- Install the latest updates.
+
+7. Remove Phone Case
+- Temporarily remove the protective case to improve heat dissipation.
+
+8. Verify Charger
+- Use only manufacturer-approved chargers and cables.
+
+9. Check Storage
+- Ensure at least 15% free storage is available.
+
+Escalation:
+If overheating continues after performing all troubleshooting steps, escalate to the Mobile Device Support Team for hardware diagnostics.
+
+Resolution:
+Close unnecessary applications, restart the device, update software, verify battery health, and use approved charging accessories.
